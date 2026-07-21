@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Force Ring — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f6f7fb; --surface: #ffffff; --ink: #111827; --muted: #6b7280;
+    --accent: #2563eb; --line: #e3e7ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b1220; --surface: #141c2c; --ink: #e5e7eb; --muted: #9ca3af;
+      --accent: #60a5fa; --line: #2a3346;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+  .bell {
+    width: 38px; height: 38px; flex: none; border-radius: 10px;
+    background: var(--accent); display: grid; place-items: center;
+  }
+  .bell svg { width: 22px; height: 22px; fill: #fff; }
+  h1 { font-size: 1.7rem; margin: 0; letter-spacing: -0.01em; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 6px 0 28px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 20px 22px; margin: 18px 0;
+  }
+  .lede { font-size: 1.05rem; }
+  .lede strong { color: var(--accent); }
+  h2 { font-size: 1.15rem; margin: 34px 0 10px; letter-spacing: -0.01em; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.25rem; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  code {
+    background: rgba(127,127,127,.14); padding: 1px 6px; border-radius: 6px;
+    font-size: 0.92em;
+  }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 40px;
+    border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="bell" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5S10.5 3.17 10.5 4v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+    </span>
+    <h1>Force Ring — Privacy Policy</h1>
+  </header>
+  <p class="updated">Last updated: 20 July 2026</p>
+
+  <p>Force Ring raises your phone's ringer and notification volume when a word you
+  choose appears in an incoming message. This policy explains exactly what the app
+  does and does not do with your information.</p>
+
+  <div class="card">
+    <p class="lede" style="margin:0;"><strong>The short version:</strong> Force Ring does
+    not collect, store, transmit, or share any personal data. Everything the app does
+    happens on your device.</p>
+  </div>
+
+  <h2>What the app accesses, and why</h2>
+  <p><strong>Notification access (Notification Listener).</strong> To detect your trigger
+  word, Force Ring reads the text of notifications posted on your device — including the
+  SMS, MMS, and RCS message notifications shown by your messaging app. Each notification's
+  text is compared to your trigger word <strong>in memory, on your phone, at the moment it
+  arrives</strong>. The text is never saved, copied, logged, transmitted off the device,
+  or shown to anyone. Notifications that do not contain your trigger word are ignored.</p>
+
+  <p><strong>Do Not Disturb access (Notification Policy access).</strong> Used only to turn
+  off silent / Do Not Disturb mode so the ringer can sound when your trigger word is
+  detected. No information is read through this permission.</p>
+
+  <p><strong>Modify audio settings.</strong> Used only to raise the ringtone, notification,
+  alarm, and media volumes.</p>
+
+  <h2>What we store</h2>
+  <p>The only thing Force Ring saves is the <strong>trigger word you type</strong>, kept in
+  the app's private storage on your device so it is remembered between launches. It is
+  excluded from cloud backup and device-to-device transfer. It never leaves your phone.
+  Clearing the word in the app, or uninstalling the app, removes it.</p>
+
+  <h2>What we do NOT do</h2>
+  <ul>
+    <li>We do <strong>not</strong> collect or store the content of your messages.</li>
+    <li>We do <strong>not</strong> send any data to us or to any third party.</li>
+    <li>We do <strong>not</strong> use analytics, advertising, tracking, or crash reporting.</li>
+    <li>We do <strong>not</strong> include third-party SDKs that collect data.</li>
+    <li>We do <strong>not</strong> require an account, sign-in, or internet connection.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Force Ring is a general-purpose utility and is not directed at children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be posted at this same address with a
+  new "last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:benhertz1@gmail.com">benhertz1@gmail.com</a></p>
+
+  <footer>Force Ring · <code>com.forcering.app</code></footer>
+</div>
+</body>
+</html>
